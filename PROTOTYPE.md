@@ -38,7 +38,7 @@ Love
 
 3. Select any quote. You will see details of the quote that include "tags".
 
-Love
+Jesus
 
 1. Search "jesus"
 
